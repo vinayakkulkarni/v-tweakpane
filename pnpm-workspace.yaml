@@ -6,8 +6,3 @@ allowBuilds:
   esbuild: true
   workerd: true
   sharp: false
-
-minimumReleaseAgeExclude:
-  - '@tsdown/css@0.23.2'
-  - tsdown@0.23.2
-  - vite-plus@1.4.0
